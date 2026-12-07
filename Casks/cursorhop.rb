@@ -1,6 +1,6 @@
 cask "cursorhop" do
   version "1.0"
-  sha256 :no_check
+  sha256 "e44b0cb91532ab67b5dd0e897a48dbe3154b647ae959891a6ebea1dd90ec42d3"
 
   url "https://github.com/jvon1904/CursorHop/releases/download/v#{version}/CursorHop-#{version}.zip"
   name "CursorHop"
